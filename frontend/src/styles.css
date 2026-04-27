@@ -1,0 +1,64 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --page: #edf3eb;
+  --panel: rgba(255, 255, 255, 0.92);
+  --panel-soft: #f4f8f1;
+  --panel-line: rgba(34, 94, 60, 0.12);
+  --line: #dfe9df;
+  --line-strong: #bfd0c1;
+  --ink: #14271d;
+  --ink-soft: #294536;
+  --muted: #667a6d;
+  --accent: #225e3c;
+  --accent-strong: #163f2b;
+  --accent-soft: rgba(34, 94, 60, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background:
+    radial-gradient(circle at top left, rgba(183, 140, 69, 0.14), transparent 24%),
+    radial-gradient(circle at top right, rgba(34, 94, 60, 0.12), transparent 32%),
+    var(--page);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  color: var(--ink);
+  font-family: "Manrope", ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.contrast-more {
+  --page: #e6eee2;
+  --panel: rgba(255, 255, 255, 1);
+  --panel-soft: #edf4e8;
+  --panel-line: rgba(10, 31, 19, 0.28);
+  --line: #c2d0c3;
+  --line-strong: #7b9780;
+  --ink: #08140d;
+  --ink-soft: #0d2518;
+  --muted: #31473b;
+  --accent: #0e4a29;
+  --accent-strong: #082d19;
+  --accent-soft: rgba(14, 74, 41, 0.18);
+}

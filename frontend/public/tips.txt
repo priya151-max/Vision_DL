@@ -1,0 +1,8 @@
+Check ingredient labels for hidden sugars such as dextrose, syrup solids, and malt extract.
+Scan the ingredients panel from a straight angle so small text stays readable.
+If a product is marked caution, compare it with a simpler ingredient alternative.
+Nut traces can appear in flavor blends and chocolate coatings, so inspect secondary labels too.
+Bright, even lighting helps OCR detect ingredients more clearly than flash glare.
+Review additives and color agents when you have chemical sensitivity enabled in settings.
+Upload close-up images when the front label does not show the full ingredient list.
+Use your recent scan trends to notice which risk type appears most often in your purchases.

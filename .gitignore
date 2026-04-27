@@ -1,0 +1,35 @@
+# Node
+node_modules/
+dist/
+
+# Environment
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Backend data
+backend/data/
+
+# Hardware captures
+hardware/captures/
+
+# AI artifacts (models, logs)
+ai-model/artifacts/
+*.pt
+*.pth
+
+# Datasets (IMPORTANT)
+*.gz
+*.jsonl
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
