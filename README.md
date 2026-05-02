@@ -1,4 +1,4 @@
-# VisionDL
+# VisionDL - Verified Ingredient Scanner and Ibtelligent Observation Network
 
 VisionDL is a food-label safety system that combines OCR, ingredient analysis, user sensitivity profiles, and a DistilBERT+CNN classifier to help users decide whether a product is safe, cautionary, or unsafe.
 
