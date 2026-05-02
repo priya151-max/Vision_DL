@@ -275,7 +275,3 @@ python -m py_compile ai-model/infer.py ai-model/train_model.py hardware/pi_camer
 - OCR quality depends heavily on image quality
 - TensorBoard log viewing may require additional local Python package cleanup depending on environment
 - Raspberry Pi user email must match the active frontend user for direct scan-to-dashboard updates
-
-## License
-
-No license file is currently included in this repository.
