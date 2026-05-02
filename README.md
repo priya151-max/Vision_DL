@@ -84,11 +84,13 @@ The Raspberry Pi service:
 - performs blur scoring
 - sends the best frame to the backend
 - serves MJPEG preview and status endpoints for the frontend
-## Raspberry Pi 4B
+# Raspberry Pi 4B
 <img width="1000" height="648" alt="pi" src="https://github.com/user-attachments/assets/86aeb89d-dab6-41bf-a5a7-ac914c37933b" />
-## Raspberry Pi Camera
+
+# Raspberry Pi Camera
 <img width="225" height="225" alt="cam" src="https://github.com/user-attachments/assets/9454b095-3947-410e-9610-a25c7f2e435e" />
-## button
+
+# button
 <img width="261" height="265" alt="image" src="https://github.com/user-attachments/assets/035ac711-a557-4a40-b0fb-552bbf96112d" />
 
 # Hardware Connection
